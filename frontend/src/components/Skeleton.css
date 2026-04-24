@@ -1,0 +1,11 @@
+.skeleton {
+  display: inline-block;
+  background: linear-gradient(90deg, #e0e7ef 25%, #f5f7fa 50%, #e0e7ef 75%);
+  border-radius: 8px;
+  animation: skeletonPulse 1.2s infinite linear;
+}
+@keyframes skeletonPulse {
+  0% { opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { opacity: 0.7; }
+}

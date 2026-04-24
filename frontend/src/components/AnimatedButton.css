@@ -1,0 +1,22 @@
+.animated-btn {
+  background: linear-gradient(90deg, #2A7FFF 0%, #00C9A7 100%);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(42,127,255,0.10);
+  transition: background 0.2s, box-shadow 0.2s, color 0.2s;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+.animated-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.animated-btn:focus {
+  box-shadow: 0 0 0 3px #2A7FFF33;
+}
