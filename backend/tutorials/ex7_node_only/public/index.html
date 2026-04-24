@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ex-7 Node.js Only Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    pre { background: #f3f3f3; padding: 1rem; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Ex-7 Node.js Only Demo</h1>
+  <p>This demo uses only built-in Node.js modules: <strong>http</strong>, <strong>fs</strong>, <strong>path</strong>, and <strong>url</strong>.</p>
+  <ul>
+    <li><a href="/api/hospitals" target="_blank">GET /api/hospitals</a> - returns sample hospital data</li>
+    <li><a href="/file?name=index.html" target="_blank">GET /file?name=index.html</a> - safely serves the demo HTML file</li>
+    <li><a href="/redirect?to=/api/hospitals" target="_blank">GET /redirect?to=/api/hospitals</a> - redirect to the hospitals endpoint</li>
+  </ul>
+  <p>Try the safe file serving endpoint with a file name inside <code>public/</code> and avoid directory traversal.</p>
+  <h2>Sample JSON data</h2>
+  <pre>{
+  "name": "WellSync General",
+  "type": "Community",
+  "open247": true
+}</pre>
+</body>
+</html>

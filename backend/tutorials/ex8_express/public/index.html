@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ex-8 Express Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; line-height: 1.6; }
+    label, input, button { display: block; margin: 0.5rem 0; }
+    input[type="text"] { width: 100%; max-width: 400px; padding: 0.5rem; }
+    button { padding: 0.6rem 1rem; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Ex-8 Express Demo</h1>
+  <p>This demo uses <strong>Express</strong> plus <strong>fs</strong> and <strong>path</strong> to manage a JSON log file.</p>
+  <p><a href="/api/logs" target="_blank">View /api/logs</a></p>
+  <h2>Add a log message</h2>
+  <form action="/api/logs" method="post">
+    <label for="message">Message</label>
+    <input type="text" id="message" name="message" placeholder="Type a log message" required />
+    <button type="submit">Submit</button>
+  </form>
+  <p>On submit, the server appends your message to <code>data.json</code> and redirects back to this page.</p>
+</body>
+</html>

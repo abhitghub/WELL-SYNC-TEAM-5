@@ -1,0 +1,17 @@
+[
+  {
+    "name": "WellSync General Hospital",
+    "type": "Community",
+    "open247": true
+  },
+  {
+    "name": "Northside Urgent Care",
+    "type": "Urgent Care",
+    "open247": false
+  },
+  {
+    "name": "Sunrise Specialty Clinic",
+    "type": "Specialty",
+    "open247": false
+  }
+]
